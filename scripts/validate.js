@@ -85,8 +85,10 @@ function validate(s, index, seenTitles) {
 const feed = JSON.parse(fs.readFileSync(path.join(ROOT, "feed.json"), "utf8"));
 if (!Array.isArray(feed.stories)) { console.log("feed.json has no stories array"); process.exit(1); }
 
+// Ilk 50 satir uygulamayla gelen hikayelerdir; sonrakiler feed.json icindeki hikayelerin kendi satirlari.
+const BUNDLED = 50;
 const seen = new Set(fs.readFileSync(path.join(ROOT, "titles.txt"), "utf8")
-  .split("\n").map(l => l.split(" :: ")[0].trim().toLowerCase()).filter(Boolean));
+  .split("\n").slice(0, BUNDLED).map(l => l.split(" :: ")[0].trim().toLowerCase()).filter(Boolean));
 
 let bad = 0;
 const ids = new Set();
