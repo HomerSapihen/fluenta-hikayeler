@@ -74,11 +74,43 @@ function validate(s, index, seenTitles) {
     if (plan[2].after > paras.length - 2) errs.push("last image too close to the end: " + plan[2].after);
   }
 
-  if (!Array.isArray(s.images)) errs.push("images must be an array");
+  if (!Array.isArray(s.images) || s.images.length !== 3) errs.push("images must have 3 entries");
   (s.images || []).forEach((im, i) => {
     if (!Number.isInteger(im.after) || im.after < 0 || im.after >= paras.length) errs.push("image position " + i);
-    if (typeof im.src !== "string" || !im.src.startsWith(IMG_HOST)) errs.push("image src " + i);
+    if (plan[i] && im.after !== plan[i].after) errs.push("image " + i + " position differs from imagePrompts");
+    if (!im.alt) errs.push("image alt " + i);
+    const want = IMG_HOST + "main/img/" + s.id + "-" + (i + 1) + ".svg";
+    if (im.src !== want) { errs.push("image src should be " + want); return; }
+    const file = path.join(ROOT, "img", s.id + "-" + (i + 1) + ".svg");
+    if (!fs.existsSync(file)) { errs.push("missing file " + path.basename(file)); return; }
+    checkSvg(fs.readFileSync(file, "utf8")).forEach(e => errs.push(path.basename(file) + ": " + e));
   });
+  return errs;
+}
+
+const BANNED_TAGS = ["text", "tspan", "image", "script", "style", "foreignObject", "filter", "use", "a", "iframe", "animate"];
+
+function checkSvg(svg) {
+  const errs = [];
+  if (!/^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg" viewBox="0 0 900 600">/.test(svg.trim())) errs.push("bad root tag");
+  if (!svg.trim().endsWith("</svg>")) errs.push("missing closing tag");
+  const kb = Buffer.byteLength(svg) / 1024;
+  if (kb < 2 || kb > 12) errs.push("size " + kb.toFixed(1) + " KB");
+  for (const t of BANNED_TAGS) if (new RegExp("<" + t + "[\\s>/]", "i").test(svg)) errs.push("banned tag: " + t);
+  if (/\bon[a-z]+\s*=|javascript:|https?:\/\/(?!www\.w3\.org)/i.test(svg)) errs.push("external link or event handler");
+  const stack = [];
+  for (const m of svg.matchAll(/<(\/?)([a-zA-Z]+)[^>]*?(\/?)>/g)) {
+    if (m[3]) continue;
+    if (m[1]) {
+      if (stack.pop() !== m[2]) { errs.push("unbalanced tag: " + m[2]); break; }
+    } else stack.push(m[2]);
+  }
+  if (stack.length && !errs.some(e => e.startsWith("unbalanced"))) errs.push("unclosed tag: " + stack[stack.length - 1]);
+  const ids = new Set([...svg.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]));
+  for (const m of svg.matchAll(/url\(#([^)]+)\)/g)) if (!ids.has(m[1])) errs.push("undefined id: " + m[1]);
+  const shapes = (svg.match(/<(rect|circle|ellipse|path|polygon|polyline|line)\b/g) || []).length;
+  if (shapes < 18) errs.push("too few shapes: " + shapes);
+  if (!/Gradient/.test(svg)) errs.push("no gradient");
   return errs;
 }
 

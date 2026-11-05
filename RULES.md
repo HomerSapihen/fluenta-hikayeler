@@ -1,6 +1,6 @@
 # Weekly Story Rules
 
-Fluenta teaches English to Turkish speakers. This repository holds the stories the app downloads each week. `feed.json` is the only file the app reads, plus any pictures under `img/`.
+Fluenta teaches English to Turkish speakers. This repository holds the stories the app downloads each week. `feed.json` is the only file the app reads, plus the pictures under `img/`.
 
 ## Choosing the level
 
@@ -23,7 +23,9 @@ Append one object to the `stories` array in `feed.json`. Never edit or remove ea
   "trSummary": "Two or three Turkish sentences that create curiosity and do not reveal the ending.",
   "body": "First paragraph.\n\nSecond paragraph.",
   "glossary": { "suitcase": "bavul" },
-  "images": [],
+  "images": [
+    { "after": 2, "alt": "Kısa Türkçe açıklama", "src": "https://raw.githubusercontent.com/HomerSapihen/fluenta-hikayeler/main/img/wk-2026-11-09-1.svg" }
+  ],
   "imagePrompts": [
     { "after": 2, "alt": "Kısa Türkçe açıklama", "prompt": "English scene description" }
   ]
@@ -32,7 +34,8 @@ Append one object to the `stories` array in `feed.json`. Never edit or remove ea
 
 - `id` is `wk-` plus today's UTC date. `publishedAt` is the current UTC time.
 - `category` is one of: Macera, Gizem, Bilim Kurgu, Aile, Dostluk, Tarih, Yolculuk, Aşk, Komedi, Doğa, Gerilim, İş Hayatı, Fantastik.
-- `images` stays empty unless a picture file was really added under `img/`. `imagePrompts` always has exactly 3 entries, so pictures can be added later.
+- `images` has exactly 3 entries, one per picture drawn by following `ART.md`: `{ "after": 2, "alt": "Kısa Türkçe açıklama", "src": "https://raw.githubusercontent.com/HomerSapihen/fluenta-hikayeler/main/img/wk-2026-11-09-1.svg" }`. `after` and `alt` match the same position in `imagePrompts`.
+- `imagePrompts` also has exactly 3 entries and records what each picture shows.
 
 ## Text rules
 

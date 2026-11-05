@@ -39,7 +39,23 @@
         "goat": "keçi",
         "ministry": "bakanlık"
       },
-      "images": [],
+      "images": [
+        {
+          "after": 2,
+          "alt": "Küçük beyaz bir keçi, okulun yanındaki çay kutularından yapılmış basamaklara bakıyor",
+          "src": "https://raw.githubusercontent.com/HomerSapihen/fluenta-hikayeler/main/img/wk-2026-11-04-1.svg"
+        },
+        {
+          "after": 11,
+          "alt": "Çocuklar bahçeden çatıdaki keçiye bakıyor",
+          "src": "https://raw.githubusercontent.com/HomerSapihen/fluenta-hikayeler/main/img/wk-2026-11-04-2.svg"
+        },
+        {
+          "after": 13,
+          "alt": "Gri paltolu müfettiş çatıda keçiye elma uzatıyor",
+          "src": "https://raw.githubusercontent.com/HomerSapihen/fluenta-hikayeler/main/img/wk-2026-11-04-3.svg"
+        }
+      ],
       "imagePrompts": [
         {
           "after": 2,
