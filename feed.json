@@ -307,6 +307,82 @@
           "prompt": "In the rain on a tea hill a silent group waits around a bamboo pole with a glowing phone under a plastic sheet roof: girl in orange jacket, baker in a pale coat holding a power bank, woman in a purple headscarf on a stone tank."
         }
       ]
+    },
+    {
+      "id": "wk-2026-12-07",
+      "publishedAt": "2026-12-07T06:10:00Z",
+      "title": "The Giant Lemon",
+      "trTitle": "Dev Limon",
+      "level": "A2",
+      "category": "Komedi",
+      "trSummary": "Dede Orhan kırk yıldır limon fuarının altın kupasını kazanmaya çalışıyor. Fuar sabahı dev limonu ağaçtan kayboluyor. Mert küçük ayak izlerini takip edince çok şaşırtıcı bir hırsızla karşılaşıyor.",
+      "body": "On Saturday morning, the biggest lemon in the village was gone. Mert saw the empty branch and shouted for his grandfather.\n\nDede Orhan came out in his slippers. He looked at the branch for a long time. His grey moustache moved up and down.\n\n“Yesterday it was right here,” he said. “It was as big as a melon.”\n\n“Today is the Lemon Fair,” said Mert. “This year you are going to win the golden cup!”\n\n“I know,” said Dede. “For forty years I try. Now my lemon walks away.”\n\nMert looked at the ground, because he loved detective books. Under the tree there was a wide, smooth track in the grass. Next to it he saw small footprints. They were not a man's footprints.\n\n“The thief has small feet,” said Mert. “I think it is a child.”\n\n“Or a very small elephant,” said Dede. Mert laughed, and then he followed the track.\n\nIt went past the tomato plants and along the old wall. At the end of the wall there was a hole in the fence. Mert went down on his hands and knees.\n\n“I am too old for holes,” said Dede. “I will walk around the long way.”\n\nOn the other side of the fence was Mrs. Hatice's garden. A little girl in a yellow dress sat on the grass. It was Defne, Mrs. Hatice's granddaughter. She was four years old, and she was having tea with the lemon.\n\nThe lemon sat on a small chair. Defne had put a doll's scarf around it. She had drawn two eyes and a big smile on it with a red crayon.\n\n“Hello, Defne,” said Mert, very carefully. “Who is your friend?”\n\n“This is Sunny,” she said. “He fell from the sky last night. He is a baby moon.”\n\nMert did not know what to say. He looked at his phone. It was nine o'clock, and the fair was going to start at ten.\n\nThen Dede arrived at the gate with Mrs. Hatice. Both of them were out of breath. Mrs. Hatice put her hand over her mouth.\n\n“Defne! Where did you get that lemon?” she asked.\n\n“Sunny came to my house,” said Defne. She held the lemon with both arms. “He is tired. He wants to stay.”\n\nDede did not say anything for a moment. He looked at the smiling lemon, and then he looked at Defne. Her eyes were getting wet.\n\n“Mert,” he said slowly, “we can wash the face and take him to the fair. But a baby moon should not be alone.”\n\nHe turned to the little girl. “Defne, would you like to come to a big party with Sunny? You can hold him on your lap.”\n\nDefne thought about it. “Can I wear my yellow shoes?”\n\n“You can wear anything you like,” said Dede.\n\nAt ten o'clock they walked into the fair. Defne sat on Dede's shoulders and held the lemon. It was heavier than her dinner plate. There were lemons everywhere. Some were small, some were round, and all of them were perfect.\n\nMrs. Yıldız, the judge, walked along the tables with a notebook. She stopped in front of Dede's table and pushed up her glasses.\n\n“Mr. Orhan, this lemon has a face,” she said.\n\n“He has a name too,” said Defne. “He is Sunny. Please don't cut him.”\n\nMrs. Yıldız looked at the little girl for a second. Then she put the lemon on the scale. Everybody in the room became quiet. The needle moved, and moved, and stopped at one kilo and four hundred grams.\n\n“This is the biggest lemon in the history of our fair,” said Mrs. Yıldız. “The golden cup is yours, Mr. Orhan.”\n\nDede took the cup in both hands. He had waited forty years for this day, but he did not say a word. He only looked at Defne. Then he put the cup in her arms, next to the lemon.\n\n“Please keep it for me for one day,” he said. “It is too big for my shelf.”\n\nThat evening, Dede went to Mrs. Hatice's garden with a small paper bag. Sunny sat on his little chair again, and Defne was giving him more tea.\n\n“I brought you something,” said Dede. He gave her a seed from the same tree. “Plant it in a pot. In a few years you can have your own baby moon.”\n\nLater, Mert stood at the window and looked at the real moon over the hills. “Don't you dare fall into our garden,” he said. “Dede has no more room on the shelf.”",
+      "glossary": {
+        "branch": "dal",
+        "grandfather": "büyükbaba, dede",
+        "slippers": "terlik",
+        "moustache": "bıyık",
+        "melon": "kavun",
+        "golden": "altın renkli, altın",
+        "cup": "kupa",
+        "detective": "dedektif",
+        "track": "iz, yol",
+        "footprints": "ayak izleri",
+        "thief": "hırsız",
+        "elephant": "fil",
+        "fence": "çit",
+        "scarf": "atkı, eşarp",
+        "crayon": "mum boya",
+        "granddaughter": "kız torun",
+        "tired": "yorgun",
+        "breath": "nefes",
+        "gate": "bahçe kapısı",
+        "lap": "kucak",
+        "shoulders": "omuzlar",
+        "judge": "jüri üyesi, hakem",
+        "scale": "terazi, tartı",
+        "needle": "ibre",
+        "history": "tarih",
+        "shelf": "raf",
+        "pot": "saksı",
+        "carefully": "dikkatlice",
+        "notebook": "not defteri",
+        "seed": "çekirdek, tohum"
+      },
+      "images": [
+        {
+          "after": 2,
+          "alt": "Dede Orhan ve Mert, limon ağacının boş dalına bakıyor",
+          "src": "https://raw.githubusercontent.com/HomerSapihen/fluenta-hikayeler/main/img/wk-2026-12-07-1.svg"
+        },
+        {
+          "after": 11,
+          "alt": "Küçük Defne, atkılı büyük limonla çay partisi yapıyor",
+          "src": "https://raw.githubusercontent.com/HomerSapihen/fluenta-hikayeler/main/img/wk-2026-12-07-2.svg"
+        },
+        {
+          "after": 23,
+          "alt": "Dede Orhan, omuzlarındaki Defne ve gülen limonla fuara giriyor",
+          "src": "https://raw.githubusercontent.com/HomerSapihen/fluenta-hikayeler/main/img/wk-2026-12-07-3.svg"
+        }
+      ],
+      "imagePrompts": [
+        {
+          "after": 2,
+          "alt": "Dede Orhan ve Mert, limon ağacının boş dalına bakıyor",
+          "prompt": "An old man with a grey moustache, straw hat and green vest points up at a bare branch of a lemon tree, while a boy in a blue cap and orange t-shirt stands beside him in a sunny garden with a stone wall."
+        },
+        {
+          "after": 11,
+          "alt": "Küçük Defne, atkılı büyük limonla çay partisi yapıyor",
+          "prompt": "A four-year-old girl in a yellow dress with two dark pigtails sits on the grass holding a tiny cup, having tea with a huge smiling lemon in a red scarf on a small chair, while a boy peeks through a fence hole."
+        },
+        {
+          "after": 23,
+          "alt": "Dede Orhan, omuzlarındaki Defne ve gülen limonla fuara giriyor",
+          "prompt": "At a fair under a red and cream striped tent, a grey-haired old man carries a little girl with pigtails on his shoulders. She hugs a giant smiling lemon. A woman judge in purple with glasses and a notebook watches nearby."
+        }
+      ]
     }
   ]
 }
