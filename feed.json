@@ -538,6 +538,81 @@
           "prompt": "Stormy dusk, rising brown river. Eight people cross the sagging bridge in single file along a chalk line: a teacher, children in yellow raincoats, the woman in the teal jacket in the middle, the grey-haired old man last. A warm lit house glows on the far bank."
         }
       ]
+    },
+    {
+      "id": "wk-2026-12-28",
+      "publishedAt": "2026-12-28T06:12:53Z",
+      "title": "The Duck in the Lift",
+      "trTitle": "Asansördeki Ördek",
+      "level": "A1",
+      "category": "Komedi",
+      "trSummary": "Mina her sabah asansörle okula iner. Bir sabah dördüncü katta asansörün kapısı açılır ve içeri küçük sarı bir ördek girer. Ördek nereden geliyor ve asansörü nasıl bu kadar iyi tanıyor?",
+      "body": "Mina is ten years old. She lives on the sixth floor of a tall building. Every morning she takes the lift to school. Today the lift stops on the fourth floor. The door opens, and a small yellow duck is standing there.\n\nThe duck looks at Mina. Mina looks at the duck. “Quack,” says the duck. Then it walks into the lift and sits next to her school bag.\n\n“Hello, little duck,” says Mina. “Where is your home?” The duck says nothing. It looks at the buttons on the wall. Mina pushes the button for the ground floor.\n\nThe lift goes down. On the second floor, the door opens. Old Mrs Aydin is waiting with a watering can. She sees the duck and her mouth opens wide.\n\n“A duck?” she says. “It is not mine. I only have flowers.” She puts some water in her hand. The duck drinks it and says thank you with a loud quack.\n\nOn the first floor, Mr Tan gets in. He has a bag from the bakery. “Is that a toy?” he asks.\n\n“No, it is a real duck,” says Mina. “It was on the fourth floor.”\n\nMr Tan laughs. “Nobody has a duck here. Pets are not allowed. Mr Kara says so.” He gives the duck a small piece of bread. The duck eats it very fast.\n\nThe lift reaches the ground floor. The door opens, but the duck does not move. Mina looks at her watch. School starts in ten minutes. “I can't leave you here,” she says.\n\nThen the duck jumps up. It pushes the top button with its beak. The door closes, and the lift goes up, up, up. “You know this lift!” says Mina.\n\nThe lift stops at the roof. The door opens, and cool wind comes in. On the roof there is a big blue tub full of water. Two more ducks are swimming in it. Next to the tub sits Mr Kara, the building manager. He has a bag of seeds in his hand.\n\nMr Kara sees Mina, and his face goes white. “Oh no,” he says. “Mina. Please don't tell anyone.”\n\n“But you made the rule,” says Mina. “No pets. It is on the wall in the hall.”\n\n“I know,” says Mr Kara. He sits down on a box. “In spring, I find three eggs in the park. Nobody is there. I take them home. Now I have three ducks. My flat is too small, so they live up here.”\n\n“And this one?” asks Mina.\n\n“That is Pasha. He loves the lift. He pushes the button and visits the people. Every morning I look for him in the whole building.”\n\nMina laughs. “He likes the fourth floor.”\n\n“Yes. It has a soft carpet,” says Mr Kara. “So, what do you want, Mina? Are you going to tell?”\n\nMina thinks for a moment. Pasha sits on her shoe and closes his eyes. “I want to feed them after school,” she says. “Every day.”\n\nMr Kara smiles for the first time. “It is a deal,” he says. They shake hands. Pasha quacks.\n\nThe next morning, Mina is late again. The lift stops on the fourth floor. The door opens. Three yellow ducks stand in a row, and Mr Kara stands behind them with a red face.\n\n“They want to go to school too,” he says.\n\nMina holds the door open and laughs. “Then we need a bigger lift.”",
+      "glossary": {
+        "duck": "ördek",
+        "lift": "asansör",
+        "floor": "kat",
+        "building": "bina",
+        "button": "düğme",
+        "watering": "sulama",
+        "flowers": "çiçekler",
+        "pets": "evcil hayvanlar",
+        "bakery": "fırın",
+        "toy": "oyuncak",
+        "bread": "ekmek",
+        "beak": "gaga",
+        "roof": "çatı",
+        "tub": "küvet, leğen",
+        "seeds": "tohumlar",
+        "manager": "yönetici",
+        "eggs": "yumurtalar",
+        "carpet": "halı",
+        "deal": "anlaşma",
+        "shake": "sıkmak (el sıkmak)",
+        "swimming": "yüzmek",
+        "wind": "rüzgâr",
+        "rule": "kural",
+        "wall": "duvar",
+        "hall": "koridor, hol",
+        "watch": "kol saati",
+        "stops": "durur",
+        "quacks": "vak vak der",
+        "drinks": "içer"
+      },
+      "images": [
+        {
+          "after": 2,
+          "alt": "Mina asansörde, yanında küçük sarı bir ördek",
+          "src": "https://raw.githubusercontent.com/HomerSapihen/fluenta-hikayeler/main/img/wk-2026-12-28-1.svg"
+        },
+        {
+          "after": 10,
+          "alt": "Çatıda mavi bir leğen, içinde ördekler ve oturan yönetici",
+          "src": "https://raw.githubusercontent.com/HomerSapihen/fluenta-hikayeler/main/img/wk-2026-12-28-2.svg"
+        },
+        {
+          "after": 19,
+          "alt": "Mina ve Bay Kara çatıda el sıkışıyor",
+          "src": "https://raw.githubusercontent.com/HomerSapihen/fluenta-hikayeler/main/img/wk-2026-12-28-3.svg"
+        }
+      ],
+      "imagePrompts": [
+        {
+          "after": 2,
+          "alt": "Mina asansörde, yanında küçük sarı bir ördek",
+          "prompt": "Inside a small apartment lift with beige walls and a warm ceiling lamp, a ten-year-old girl with dark brown pigtails, a red coat and blue trousers looks down at a small yellow duck with an orange beak standing beside her green school bag."
+        },
+        {
+          "after": 10,
+          "alt": "Çatıda mavi bir leğen, içinde ördekler ve oturan yönetici",
+          "prompt": "A sunny city rooftop in the morning. A girl with dark brown pigtails and a red coat stands in a glowing lift doorway beside a small yellow duck. A big blue tub holds two more ducks, and a grey-haired man in a grey coat sits on a box holding a bag of seeds."
+        },
+        {
+          "after": 19,
+          "alt": "Mina ve Bay Kara çatıda el sıkışıyor",
+          "prompt": "On a golden-lit rooftop, the girl with dark brown pigtails and a red coat shakes hands with the grey-haired man in glasses and a grey coat. A small yellow duck stands between them near their feet, and a blue tub with two ducks sits behind."
+        }
+      ]
     }
   ]
 }
