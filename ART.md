@@ -60,5 +60,7 @@ If the kit lacks something, write a helper inside your scene file. Do not change
 1. If `puppeteer-core` is missing: `npm install --no-save puppeteer-core`.
 2. Write `art/scenes/<id>.js`.
 3. Run `node art/render.js --sheet /tmp/sheet.png <id>` and look at the image. Use `--one /tmp/one.png <id> <n>` for a large view.
+   - A very heavy scene can pass the small sheet and still hang at full size, so check the full-size render too. If it times out more than once, simplify the background first: flat shapes for distant furniture, fewer windows, leaves, flowers and dust.
+   - `build: "broad"` with `coat` or `puffer` hides the hand. Pick another build when the hand matters.
 4. Ask: does each scene read at a glance? Could it be a book cover? Are arms, legs and objects in place? Is anything empty or flat? Fix, render and look again. A picture you have not looked at after its last change is not finished.
 5. Run `node art/render.js <id>` to write the WebP files.
