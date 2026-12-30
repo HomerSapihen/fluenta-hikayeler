@@ -79,38 +79,22 @@ function validate(s, index, seenTitles) {
     if (!Number.isInteger(im.after) || im.after < 0 || im.after >= paras.length) errs.push("image position " + i);
     if (plan[i] && im.after !== plan[i].after) errs.push("image " + i + " position differs from imagePrompts");
     if (!im.alt) errs.push("image alt " + i);
-    const want = IMG_HOST + "main/img/" + s.id + "-" + (i + 1) + ".svg";
+    const want = IMG_HOST + "main/img/" + s.id + "-" + (i + 1) + ".webp";
     if (im.src !== want) { errs.push("image src should be " + want); return; }
-    const file = path.join(ROOT, "img", s.id + "-" + (i + 1) + ".svg");
+    const file = path.join(ROOT, "img", s.id + "-" + (i + 1) + ".webp");
     if (!fs.existsSync(file)) { errs.push("missing file " + path.basename(file)); return; }
-    checkSvg(fs.readFileSync(file, "utf8")).forEach(e => errs.push(path.basename(file) + ": " + e));
+    checkWebp(fs.readFileSync(file)).forEach(e => errs.push(path.basename(file) + ": " + e));
   });
+  if (!fs.existsSync(path.join(ROOT, "art", "scenes", s.id + ".js"))) errs.push("missing art/scenes/" + s.id + ".js");
   return errs;
 }
 
-const BANNED_TAGS = ["text", "tspan", "image", "script", "style", "foreignObject", "filter", "use", "a", "iframe", "animate"];
-
-function checkSvg(svg) {
+/* A picture must be a real WebP of a sensible size; under 12 KB means an empty or broken scene. */
+function checkWebp(buf) {
   const errs = [];
-  if (!/^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg" viewBox="0 0 900 600">/.test(svg.trim())) errs.push("bad root tag");
-  if (!svg.trim().endsWith("</svg>")) errs.push("missing closing tag");
-  const kb = Buffer.byteLength(svg) / 1024;
-  if (kb < 2 || kb > 12) errs.push("size " + kb.toFixed(1) + " KB");
-  for (const t of BANNED_TAGS) if (new RegExp("<" + t + "[\\s>/]", "i").test(svg)) errs.push("banned tag: " + t);
-  if (/\bon[a-z]+\s*=|javascript:|https?:\/\/(?!www\.w3\.org)/i.test(svg)) errs.push("external link or event handler");
-  const stack = [];
-  for (const m of svg.matchAll(/<(\/?)([a-zA-Z]+)[^>]*?(\/?)>/g)) {
-    if (m[3]) continue;
-    if (m[1]) {
-      if (stack.pop() !== m[2]) { errs.push("unbalanced tag: " + m[2]); break; }
-    } else stack.push(m[2]);
-  }
-  if (stack.length && !errs.some(e => e.startsWith("unbalanced"))) errs.push("unclosed tag: " + stack[stack.length - 1]);
-  const ids = new Set([...svg.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]));
-  for (const m of svg.matchAll(/url\(#([^)]+)\)/g)) if (!ids.has(m[1])) errs.push("undefined id: " + m[1]);
-  const shapes = (svg.match(/<(rect|circle|ellipse|path|polygon|polyline|line)\b/g) || []).length;
-  if (shapes < 18) errs.push("too few shapes: " + shapes);
-  if (!/Gradient/.test(svg)) errs.push("no gradient");
+  if (buf.toString("latin1", 0, 4) !== "RIFF" || buf.toString("latin1", 8, 12) !== "WEBP") errs.push("not a WebP file");
+  const kb = buf.length / 1024;
+  if (kb < 12 || kb > 260) errs.push("size " + kb.toFixed(1) + " KB");
   return errs;
 }
 
